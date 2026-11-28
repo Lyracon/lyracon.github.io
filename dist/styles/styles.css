@@ -1061,22 +1061,6 @@ section {
   margin: 0;
   margin-bottom: 10px;
 }
-.article {
-  padding: 40px 0 150px;
-}
-.article__container {
-  -webkit-box-sizing: border-box;
-          box-sizing: border-box;
-  width: 100%;
-  max-width: 1414px;
-  margin-left: auto;
-  margin-right: auto;
-  padding-left: 40px;
-  padding-right: 40px;
-}
-.article__content {
-  max-width: 830px;
-}
 .popup {
   -webkit-box-sizing: border-box;
           box-sizing: border-box;
@@ -1146,6 +1130,22 @@ section {
   max-width: 875px;
   margin: 0 auto;
   padding: 0 40px 40px;
+}
+.article {
+  padding: 40px 0 150px;
+}
+.article__container {
+  -webkit-box-sizing: border-box;
+          box-sizing: border-box;
+  width: 100%;
+  max-width: 1414px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 40px;
+  padding-right: 40px;
+}
+.article__content {
+  max-width: 830px;
 }
 .table {
   margin: 50px auto;
