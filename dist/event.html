@@ -23,9 +23,25 @@
         <a class="page-header__nav-link" href="#">Блог</a>
         <a class="page-header__nav-link" href="#">О нас</a>
         <a class="page-header__nav-link" href="#">Контакты</a>
+        <div class="page-header__nav-user">
+          <a class="page-header__nav-user-link" href="#">Александр С.</a>
+          <a class="page-header__nav-logout" href="#">
+            <svg class="page-header__user-icon" width="24" height="24">
+              <use xlink:href="assets/icons/symbols.svg#logout"></use>
+            </svg>
+          </a>
+        </div>
       </nav>
       <div class="page-header__right-block">
-        <a class="page-header__user-link btn" href="#">Войти</a>
+        <a class="page-header__btn btn" href="#">
+          Войти
+          <svg class="page-header__user-icon" width="24" height="24">
+            <use xlink:href="assets/icons/symbols.svg#user"></use>
+          </svg>
+        </a>
+        <button class="page-header__nav-toggle" type="button">
+
+        </button>
       </div>
     </div>
   </header>
@@ -206,107 +222,104 @@
 
 
       <form class="reserve" action="">
-        <div class="reserve__first-row">
-          <div class="reserve__item reserve__tables-list">
-            <h4 class="reserve__title">Забронировать столик</h4>
+        <div class="reserve__item reserve__tables-list">
+          <h4 class="reserve__title">Забронировать столик</h4>
 
-            <label class="checkbox-list-row checkbox-list-row--red">
-              <input class="checkbox checkbox--red" type="checkbox">
-              <span class="checkbox-text checkbox-text--red">1 стол</span>
-            </label>
-            <label class="checkbox-list-row checkbox-list-row">
-              <input class="checkbox checkbox" type="checkbox">
-              <span class="checkbox-text checkbox-text">2 стол</span>
-            </label>
-            <label class="checkbox-list-row checkbox-list-row">
-              <input class="checkbox checkbox" type="checkbox">
-              <span class="checkbox-text checkbox-text">3 стол</span>
-            </label>
-            <label class="checkbox-list-row checkbox-list-row--red">
-              <input class="checkbox checkbox--red" type="checkbox">
-              <span class="checkbox-text checkbox-text--red">4 стол</span>
-            </label>
-            <label class="checkbox-list-row checkbox-list-row">
-              <input class="checkbox checkbox" type="checkbox">
-              <span class="checkbox-text checkbox-text">5 стол</span>
-            </label>
-            <label class="checkbox-list-row checkbox-list-row">
-              <input class="checkbox checkbox" type="checkbox">
-              <span class="checkbox-text checkbox-text">6 стол</span>
-            </label>
-            <label class="checkbox-list-row checkbox-list-row--red">
-              <input class="checkbox checkbox--red" type="checkbox">
-              <span class="checkbox-text checkbox-text--red">7 стол</span>
-            </label>
-            <label class="checkbox-list-row checkbox-list-row--red">
-              <input class="checkbox checkbox--red" type="checkbox">
-              <span class="checkbox-text checkbox-text--red">8 стол</span>
-            </label>
-            <label class="checkbox-list-row checkbox-list-row--red">
-              <input class="checkbox checkbox--red" type="checkbox">
-              <span class="checkbox-text checkbox-text--red">9 стол</span>
-            </label>
-            <label class="checkbox-list-row checkbox-list-row">
-              <input class="checkbox checkbox" type="checkbox">
-              <span class="checkbox-text checkbox-text">10 стол</span>
-            </label>
-            <label class="checkbox-list-row checkbox-list-row">
-              <input class="checkbox checkbox" type="checkbox">
-              <span class="checkbox-text checkbox-text">11 стол</span>
-            </label>
-          </div>
-          <div class="reserve__item reserve__map">
-            <h4 class="reserve__title reserve__title--scene">Сцена</h4>
-            <svg class="reserve__map-icon">
-              <use xlink:href="assets/icons/symbols.svg#map"></use>
-            </svg>
-          </div>
+          <label class="checkbox-list-row checkbox-list-row--red">
+            <input class="checkbox checkbox--red" type="checkbox">
+            <span class="checkbox-text checkbox-text--red">1 стол</span>
+          </label>
+          <label class="checkbox-list-row checkbox-list-row">
+            <input class="checkbox checkbox" type="checkbox">
+            <span class="checkbox-text checkbox-text">2 стол</span>
+          </label>
+          <label class="checkbox-list-row checkbox-list-row">
+            <input class="checkbox checkbox" type="checkbox">
+            <span class="checkbox-text checkbox-text">3 стол</span>
+          </label>
+          <label class="checkbox-list-row checkbox-list-row--red">
+            <input class="checkbox checkbox--red" type="checkbox">
+            <span class="checkbox-text checkbox-text--red">4 стол</span>
+          </label>
+          <label class="checkbox-list-row checkbox-list-row">
+            <input class="checkbox checkbox" type="checkbox">
+            <span class="checkbox-text checkbox-text">5 стол</span>
+          </label>
+          <label class="checkbox-list-row checkbox-list-row">
+            <input class="checkbox checkbox" type="checkbox">
+            <span class="checkbox-text checkbox-text">6 стол</span>
+          </label>
+          <label class="checkbox-list-row checkbox-list-row--red">
+            <input class="checkbox checkbox--red" type="checkbox">
+            <span class="checkbox-text checkbox-text--red">7 стол</span>
+          </label>
+          <label class="checkbox-list-row checkbox-list-row--red">
+            <input class="checkbox checkbox--red" type="checkbox">
+            <span class="checkbox-text checkbox-text--red">8 стол</span>
+          </label>
+          <label class="checkbox-list-row checkbox-list-row--red">
+            <input class="checkbox checkbox--red" type="checkbox">
+            <span class="checkbox-text checkbox-text--red">9 стол</span>
+          </label>
+          <label class="checkbox-list-row checkbox-list-row">
+            <input class="checkbox checkbox" type="checkbox">
+            <span class="checkbox-text checkbox-text">10 стол</span>
+          </label>
+          <label class="checkbox-list-row checkbox-list-row">
+            <input class="checkbox checkbox" type="checkbox">
+            <span class="checkbox-text checkbox-text">11 стол</span>
+          </label>
         </div>
 
-        <div class="reserve__second-row">
-          <div class="reserve__item reserve__check">
-            <h4 class="reserve__title">Ваши пригласительные билеты</h4>
-            <div class="check-row">
-              <p class="check-row__count">9 шт. | 1400 ₽</p>
-              <p class="check-row__amount">12 600 ₽</p>
-            </div>
-            <div class="check-row">
-              <p class="check-row__count">4 шт. | 1250 ₽</p>
-              <p class="check-row__amount">5000 ₽</p>
-            </div>
-            <div class="check-amount">
-              <p class="check-amount__sum-label">Сумма</p>
-              <p class="check-amount__sum">17 600 ₽</p>
-            </div>
+        <div class="reserve__item reserve__map">
+          <h4 class="reserve__title reserve__title--scene">Сцена</h4>
+          <svg class="reserve__map-icon">
+            <use xlink:href="assets/icons/symbols.svg#map"></use>
+          </svg>
+        </div>
 
-            <button class="btn btn--red">
-              Купить белеты
-            </button>
+        <div class="reserve__item reserve__check">
+          <h4 class="reserve__title">Ваши пригласительные билеты</h4>
+          <div class="check-row">
+            <p class="check-row__count">9 шт. | 1400 ₽</p>
+            <p class="check-row__amount">12 600 ₽</p>
+          </div>
+          <div class="check-row">
+            <p class="check-row__count">4 шт. | 1250 ₽</p>
+            <p class="check-row__amount">5000 ₽</p>
+          </div>
+          <div class="check-amount">
+            <p class="check-amount__sum-label">Сумма</p>
+            <p class="check-amount__sum">17 600 ₽</p>
           </div>
 
-          <div class="reserve__item reserve__legend">
-            <h4 class="reserve__title">Стоимость пригласительного билета</h4>
-            <div class="reserve__legend-info">
-              <p class="reserve__legend-info-row">
-                <span class="reserve__marker reserve__marker--red"></span>
-                <span>1400 ₽ | 1 персона</span>
-              </p>
-              <p class="reserve__legend-info-row">
-                <span class="reserve__marker"></span>
-                <span>1259 ₽ | 1 персона</span>
-              </p>
-            </div>
-            <h4 class="reserve__title">Примечание</h4>
-            <div class="reserve__legend-info">
-              <p class="reserve__legend-info-row">
-                <span class="reserve__marker reserve__circle-marker reserve__circle-marker--black-n-red"></span>
-                <span>доступные места</span>
-              </p>
-              <p class="reserve__legend-info-row">
-                <span class="reserve__marker reserve__circle-marker reserve__circle-marker--gray"></span>
-                <span>забронировано</span>
-              </p>
-            </div>
+          <button class="btn btn--red">
+            Купить белеты
+          </button>
+        </div>
+
+        <div class="reserve__item reserve__legend">
+          <h4 class="reserve__title">Стоимость пригласительного билета</h4>
+          <div class="reserve__legend-info">
+            <p class="reserve__legend-info-row">
+              <span class="reserve__marker reserve__marker--red"></span>
+              <span>1400 ₽ | 1 персона</span>
+            </p>
+            <p class="reserve__legend-info-row">
+              <span class="reserve__marker"></span>
+              <span>1259 ₽ | 1 персона</span>
+            </p>
+          </div>
+          <h4 class="reserve__title">Примечание</h4>
+          <div class="reserve__legend-info">
+            <p class="reserve__legend-info-row">
+              <span class="reserve__marker reserve__circle-marker reserve__circle-marker--black-n-red"></span>
+              <span>доступные места</span>
+            </p>
+            <p class="reserve__legend-info-row">
+              <span class="reserve__marker reserve__circle-marker reserve__circle-marker--gray"></span>
+              <span>забронировано</span>
+            </p>
           </div>
         </div>
       </form>

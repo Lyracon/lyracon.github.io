@@ -23,9 +23,25 @@
         <a class="page-header__nav-link" href="#">Блог</a>
         <a class="page-header__nav-link" href="#">О нас</a>
         <a class="page-header__nav-link" href="#">Контакты</a>
+        <div class="page-header__nav-user">
+          <a class="page-header__nav-user-link" href="#">Александр С.</a>
+          <a class="page-header__nav-logout" href="#">
+            <svg class="page-header__user-icon" width="24" height="24">
+              <use xlink:href="assets/icons/symbols.svg#logout"></use>
+            </svg>
+          </a>
+        </div>
       </nav>
       <div class="page-header__right-block">
-        <a class="page-header__user-link btn" href="#">Войти</a>
+        <a class="page-header__btn btn" href="#">
+          Войти
+          <svg class="page-header__user-icon" width="24" height="24">
+            <use xlink:href="assets/icons/symbols.svg#user"></use>
+          </svg>
+        </a>
+        <button class="page-header__nav-toggle" type="button">
+
+        </button>
       </div>
     </div>
   </header>
@@ -39,7 +55,7 @@
     <div class="events">
       <section class="events__listing listing">
         <h2 class="listing__section-title section-title">Мероприятия</h2>
-        <div class="listing__events-listing">
+        <div class="listing__events-list">
           <article class="event-card listing__event-card">
             <a href="#" class="event-card__link">
               <picture class="event-card__picture">
@@ -116,10 +132,12 @@
         </p>
         <table class="table">
           <thead class="table__head">
-            <th class="table__th"></th>
-            <th class="table__th">Тариф «Light»</th>
-            <th class="table__th">Тариф «Promo»</th>
-            <th class="table__th">Тариф «All stars»</th>
+            <tr class="table__tr">
+              <th class="table__th"></th>
+              <th class="table__th">Тариф «Light»</th>
+              <th class="table__th">Тариф «Promo»</th>
+              <th class="table__th">Тариф «All stars»</th>
+            </tr>
           </thead>
           <tbody class="table__tbody">
             <tr class="table__tr">

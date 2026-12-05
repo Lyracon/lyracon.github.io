@@ -6,10 +6,6 @@
     color: @black;
     text-align: center;
 
-    &__head {
-        
-    }
-
     &__tr {
         border-bottom: 1px solid #BFBFBF;
 
@@ -77,17 +73,104 @@
         border-radius: 50%;
 
         &::after {
-                    content: "";
-                    display: block;
-                    position: absolute;
-                    top: 4px;
-                    left: 9px;
-                    width: 6px;
-                    height: 12px;
-                    border-right: 3px solid @white;
-                    border-bottom: 3px solid @white;
-                    transform: rotate(45deg);
-                    border-radius: 1px;
-                }
+            content: "";
+            display: block;
+            position: absolute;
+            top: 4px;
+            left: 9px;
+            width: 6px;
+            height: 12px;
+            border-right: 3px solid @white;
+            border-bottom: 3px solid @white;
+            transform: rotate(45deg);
+            border-radius: 1px;
+        }
+    }
+}
+
+@media @bw768 {
+    .table {
+        display: block;
+
+        &__head,
+        &__tbody,
+        &__footer {
+            display: block;
+            width: 100%;
+        }
+
+        &__head {
+            border-bottom: 1px solid #BFBFBF;
+        }
+        &__footer {
+            border-top: 1px solid #BFBFBF;
+        }
+
+        &__head-tr,
+        &__footer-tr,
+        &__tr {
+            display: flex;
+            flex-wrap: wrap;
+            width: 100%;
+        }
+
+        &__th,
+        &__footer-th {
+            box-sizing: border-box;
+            width: 33.333%;
+            height: auto;
+            padding: 20px 5px;
+            font-size: 14px;
+            text-align: center;            
+            &:nth-child(2n-1) {
+                background-color: fade(@black, 3%);
+            }
+        }
+
+
+        &__th:first-child,
+        &__footer-th:first-child {
+            display: none;
+        }
+
+        &__tr {
+            background-color: transparent;
+            border-bottom: 1px solid #BFBFBF;
+            &:nth-child(2n-1) {
+                background-color: transparent;
+            }
+        }
+
+        &__body-th {
+            display: block;
+            box-sizing: border-box;
+            width: 100%;
+            height: auto;
+            padding: 13px 10px;
+            text-align: center;
+            font-weight: 600;
+            border-right: none;
+            border-bottom: 1px solid #BFBFBF;
+            background-color: fade(@black, 3%);
+        }
+
+        &__td {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            box-sizing: border-box;
+            width: 33.333%;
+            height: 50px;
+            padding: 13px 5px;
+            border: none;
+            border-right: 1px solid #BFBFBF;
+
+            &:nth-child(2n-1) {
+                background-color: fade(@black, 3%);
+            }
+            &:last-child {
+                border-right: none;
+            }
+        }
     }
 }
