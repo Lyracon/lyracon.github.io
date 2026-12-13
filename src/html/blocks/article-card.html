@@ -1,7 +1,16 @@
 <article class="article-card @@class">
     <a class="article-card__link" href="#">
         <picture class="article-card__picture">
+
+            <source type="image/webp" media="(max-width: 450px)" srcset="@@img_webp" />
+            <source media="(max-width: 450px)" srcset="@@img" />
+
+            <source type="image/webp" media="(max-width: 1169px)" srcset="@@img_tablet_webp" />
+            <source media="(max-width: 1169px)" srcset="@@img_tablet" />
+
+            <source type="image/webp" srcset="@@img_webp" />
             <img class="article-card__img" src="@@img" alt="@@alt">
+
         </picture>
     </a>
     <div class="article-card__info">

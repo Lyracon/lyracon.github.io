@@ -10,7 +10,7 @@
   <title>Lenni</title>
 </head>
 
-<body class="body content">
+<body class="body">
   <header class="page-header">
     <div class="page-header__container">
       <a class="page-header__logo" href="#">
@@ -180,46 +180,77 @@
       </span>
     </div>
     <div class="event">
-      <div class="event__header">
-        Вечер | The Best of Sade
-        <!-- TODO -->
+      <header class="event__event-header event-header">
+
+        <h1 class="event-header__title">Вечер | The Best of Sade</h1>
+
+        <div class="event-header__cover">
+          <div class="event-header__part event-header__part--left">
+            <hr class="event-header__hr event-header__hr--left">
+            <h2 class="event-header__date">16/12/2026</h2>
+            <h2 class="event-header__place">кафе "птичка"</h2>
+            <hr class="event-header__hr event-header__hr--left">
+          </div>
+          <picture class="event-header__cover-picture">
+
+            <source type="image/webp" media="(max-width: 450px)" srcset="assets/images/events/Nirvana_mobile.webp" />
+            <source media="(max-width: 450px)" srcset="assets/images/events/Nirvana_mobile.jpg" />
+
+            <source type="image/webp" media="(max-width: 1169px)" srcset="assets/images/events/Nirvana_tablet.webp" />
+            <source media="(max-width: 1169px)" srcset="assets/images/events/Nirvana_tablet.jpg" />
+
+            <source type="image/webp" srcset="assets/images/events/Nirvana.webp" />
+            <img class="event-header__img" src="assets/images/events/Nirvana.jpg" alt="nirvana">
+
+          </picture>
+          <div class="event-header__part event-header__part--right">
+            <hr class="event-header__hr event-header__hr--right">
+            <div class="event-header__time-wrapper">
+              <h2 class="event-header__time">20.00</h2>
+              <h2 class="event-header__start-title">начало</h2>
+            </div>
+            <h2 class="event-header__address">Ленина 10 | 2 этаж</h2>
+            <hr class="event-header__hr event-header__hr--right">
+          </div>
+        </div>
+      </header>
+      <br>
+
+      <div class="content">
+        <h5>Программа мероприятия:</h5>
+        <ul>
+          <li>Программа мероприятия:20:15 — Приветствие гостей</li>
+          <li>20:30 — Первая подача блюд | Салаты</li>
+          <li>20:40 — Живой вокал | Композиции 1-3</li>
+          <li>21:20 — Подача горячих блюд</li>
+          <li>21:30 — Живой вокал | Композиции 4-7</li>
+          <li>22:15 — Подача десерта</li>
+          <li>22:30 — Живой вокал | Композиции 8-9</li>
+          <li>23:00 — Завершение вечера</li>
+        </ul>
+        <br>
+
+        <h5>The Best Of Sade</h5>
+        <p>
+          Первый альбом-компиляция Sade, выпущенный в 1994 году. Он содержит 9 треков, включая самые популярные хиты группы, раритеты и их любимые треки.
+        </p>
+        <p>
+          Группа продемонстрировала необычайное долголетие и креативность своей творческой карьеры. Она лидировала музыкальных чартах с 1994 по 1995 год, став четырехкратно платиновой в США и продав более 2 миллионов копий в Европе.
+        </p>
+        <br>
+
+        <ol>
+          <li>Your Love Is King</li>
+          <li>Hang On To Your Love</li>
+          <li>Smooth Operator</li>
+          <li>Jezebel</li>
+          <li>The Sweetest Taboo</li>
+          <li>Is It A Crime</li>
+          <li>Never As Good As The First Time</li>
+          <li>Love Is Stronger Than Pride</li>
+          <li>Paradise</li>
+        </ol>
       </div>
-      <br>
-
-      <h5>Программа мероприятия:</h5>
-      <ul>
-        <li>Программа мероприятия:20:15 — Приветствие гостей</li>
-        <li>20:30 — Первая подача блюд | Салаты</li>
-        <li>20:40 — Живой вокал | Композиции 1-3</li>
-        <li>21:20 — Подача горячих блюд</li>
-        <li>21:30 — Живой вокал | Композиции 4-7</li>
-        <li>22:15 — Подача десерта</li>
-        <li>22:30 — Живой вокал | Композиции 8-9</li>
-        <li>23:00 — Завершение вечера</li>
-      </ul>
-      <br>
-
-      <h5>The Best Of Sade</h5>
-      <p>
-        Первый альбом-компиляция Sade, выпущенный в 1994 году. Он содержит 9 треков, включая самые популярные хиты группы, раритеты и их любимые треки.
-      </p>
-      <p>
-        Группа продемонстрировала необычайное долголетие и креативность своей творческой карьеры. Она лидировала музыкальных чартах с 1994 по 1995 год, став четырехкратно платиновой в США и продав более 2 миллионов копий в Европе.
-      </p>
-      <br>
-
-      <ol>
-        <li>Your Love Is King</li>
-        <li>Hang On To Your Love</li>
-        <li>Smooth Operator</li>
-        <li>Jezebel</li>
-        <li>The Sweetest Taboo</li>
-        <li>Is It A Crime</li>
-        <li>Never As Good As The First Time</li>
-        <li>Love Is Stronger Than Pride</li>
-        <li>Paradise</li>
-      </ol>
-
 
       <form class="reserve" action="">
         <div class="reserve__item reserve__tables-list">
